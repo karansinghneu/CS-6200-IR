@@ -5,7 +5,7 @@ from collections import Counter
 import nltk
 from nltk import ngrams
 import matplotlib.pyplot as plot
-nltk.download('punkt')
+nltk.download('punkt_tab')
 import requests
 import optparse
 from lxml.html.clean import Cleaner

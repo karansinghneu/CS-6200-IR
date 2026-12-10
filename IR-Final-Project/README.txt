@@ -1,6 +1,6 @@
 SETUP
-1.Install Python(latest Version) in your system.
-2. To run my code please run "pip install requirements.txt" to import all the libraries needed for this project.
+1.Install Python 3.12 or newer in your system.
+2. To run my code please run "pip install -r requirements.txt" to import all the libraries needed for this project.
 or
 3. Please check requirements.txt for dependencies needed to run the project.
 

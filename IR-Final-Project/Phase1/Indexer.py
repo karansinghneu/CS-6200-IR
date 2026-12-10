@@ -1,4 +1,6 @@
 import os
+import nltk
+nltk.download('punkt_tab')
 from nltk.util import ngrams
 from nltk import word_tokenize
 from collections import Counter
