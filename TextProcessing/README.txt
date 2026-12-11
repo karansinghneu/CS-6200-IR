@@ -18,10 +18,10 @@ To download any library just execute the command : pip install "Library name"
 
 OR
 
-You can run pip install requirements.txt , to install all the dependencies 
+You can run pip install -r requirements.txt , to install all the dependencies 
 
 1. Unzip file
-2. Install python 
+2. Install python 3.12 or newer
 3. Go to Project settings and add the libraries above in Project Interpreter:
 
 Task 1 :
